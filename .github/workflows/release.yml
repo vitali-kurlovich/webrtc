@@ -1,7 +1,7 @@
 name: WebRTC Release
 
 env:
-  XCODE_VERSION: 26.5
+  XCODE_VERSION: 27.2
 
 on:
   workflow_dispatch:
@@ -10,7 +10,7 @@ on:
 
 jobs:
   Build-Script:
-    runs-on: macos-26
+    runs-on: macos-latest
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
