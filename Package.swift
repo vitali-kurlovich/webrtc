@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "WebRTC",
-            url: "https://github.com/vitali-kurlovich/webrtc/releases/download/0.158.0/WebRTC-v158.xcframework.zip",
-            checksum: "7d5ce2852b23d1ee83cac0978cae18f6d904789f2211c95af1d1f8b35e4f77a5",
+            url: "https://github.com/vitali-kurlovich/webrtc/releases/download/0.159.0/WebRTC-v159.xcframework.zip",
+            checksum: "379b7a933edbea8f5b4c63ca5a1268c147cd2bdc36fe70b8e05df25cc2ad1d62",
         )
     ],
 )
