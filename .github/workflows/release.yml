@@ -1,7 +1,7 @@
 name: WebRTC Release
 
 env:
-  XCODE_VERSION: 27.2
+  XCODE_VERSION: 27.1
 
 on:
   workflow_dispatch:
